@@ -23,3 +23,7 @@ The validation-selected 0.85 threshold and quality gates rejected 129/165 photos
 
 Python tests cover NMS, overlapping boxes, batch order, abstentions, image limits, missing models, empty results, aggregation and concurrency. Browser fixture tests exercise the camera picker fallback, zoom, pan, filters and downloads. Real browser runs used the public samples at 1280 and 390 CSS pixels. A phone sensor, permission prompts, physical Safari and Android browsers remain untested. No fixture is imported by the application.
 
+
+## Orientation stress check
+
+Running the real detector on the three-image sample yielded three detections horizontally and two after 90-degree rotation. Gaussian blur yielded three. Plain and regular grid synthetic backgrounds both returned zero. Only the detector was run here, bypassing the API quality gate. The test checks coordinates and records counts. It does not require rotation invariance. Repeat with python -m pytest -s tests/integration/test_stress.py. The missed animal after rotation is a concrete reason to review every box.

@@ -4,7 +4,7 @@
 - [x] Resource audit, contracts and separate model availability
 - [x] CPU training, ONNX exports, validation and held-out tests
 - [x] Real uploads, quality gates, crops, interactive results, close-up reassessment and downloads
-- [x] 16 Python tests, 3 frontend tests, Chrome fixture and real inference workflows
+- [x] 17 Python tests, 3 frontend tests, Chrome fixture and real inference workflows
 - [x] Docker image, container startup and sample inference on GitHub-hosted Linux
 - [x] Documentation, provenance, training scripts and two notebooks
 - [ ] Physical Android and iPhone camera tests. Browser picker and fallback tested in desktop Chrome only
