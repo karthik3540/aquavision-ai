@@ -117,7 +117,7 @@ async function detect(image: HTMLImageElement, a: Area) {
   const candidates: { bounding_box: Box; detection_confidence: number }[] = [];
   for (let i = 0; i < n; i++) {
     const score = data[4 * n + i];
-    if (score < (manifest.detection.threshold ?? 0.35)) continue;
+    if (score < (manifest.detection.threshold ?? 0.3)) continue;
     const x = ((data[i] - p.left) * a.w) / p.w,
       y = ((data[i + n] - p.top) * a.h) / p.h;
     const dx = (data[i + 2 * n] * a.w) / p.w / 2,
@@ -138,7 +138,7 @@ async function detect(image: HTMLImageElement, a: Area) {
     if (
       !kept.some((k) => {
         const i = intersection(k.bounding_box, d.bounding_box);
-        return i / (area(k.bounding_box) + area(d.bounding_box) - i) > 0.4;
+        return i / (area(k.bounding_box) + area(d.bounding_box) - i) > 0.3;
       })
     )
       kept.push(d);

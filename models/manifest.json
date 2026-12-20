@@ -1,1 +1,33 @@
-{}
+{
+  "detection": {
+    "version": "av-detection-0.1",
+    "sha256": "6b7794031c1c36514bb2379b3e3b01ab9705837523814c6ea71e0d67dcffd7ac",
+    "url": "https://raw.githubusercontent.com/karthik3540/aquavision-ai/main/models/detection/model.onnx",
+    "license": "CC BY 4.0 data, see THIRD_PARTY_NOTICES.md",
+    "threshold": 0.3,
+    "architecture": "Center heatmap CNN",
+    "dataset": "10.17632/h8tcn6ykky.2",
+    "input": "RGB 640 NCHW /255, letterbox 114",
+    "classes": [
+      "prawn"
+    ],
+    "metrics": "docs/evaluation.md"
+  },
+  "classification": {
+    "version": "av-classification-0.1",
+    "sha256": "12b4c294a092d0ea7274223fa667f956463a2d2520cdda490d3f5df8c5401394",
+    "url": "https://raw.githubusercontent.com/karthik3540/aquavision-ai/main/models/classification/model.onnx",
+    "license": "CC BY 4.0 data, see THIRD_PARTY_NOTICES.md",
+    "threshold": 0.85,
+    "architecture": "EfficientNet-B0 frozen + linear head",
+    "dataset": "10.17632/jhrtdj9txm.3",
+    "input": "RGB 224 NCHW ImageNet mean/std, centered padding",
+    "classes": [
+      "healthy",
+      "wssv",
+      "bg",
+      "bg_wssv"
+    ],
+    "metrics": "ml/classification/native.json"
+  }
+}
