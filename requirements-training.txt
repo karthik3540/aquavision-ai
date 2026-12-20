@@ -1,0 +1,8 @@
+-r backend/requirements.txt
+onnx
+scikit-learn
+requests
+torch
+matplotlib
+psutil
+

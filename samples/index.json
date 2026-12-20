@@ -1,1 +1,6 @@
-[]
+[
+ {"title":"Three specimen photos · composite","url":"samples/group.jpg","mode":"tray"},
+ {"title":"Individual close-up","url":"samples/individual.jpg","mode":"closeup"},
+ {"title":"Visible spots · close-up","url":"samples/indicators.jpg","mode":"closeup"},
+ {"title":"Challenging view","url":"samples/challenge.png","mode":"tray"}
+]
