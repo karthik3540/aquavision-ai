@@ -1,0 +1,45 @@
+name: Build and publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t aquavision .
+      - run: |
+          docker run --name tray -d -p 7860:7860 aquavision
+          curl --retry 12 --retry-connrefused --retry-delay 3 -fsS http://localhost:7860/health
+          curl -fsS http://localhost:7860/api/model-info
+          curl -fsS -F file=@samples/group.jpg http://localhost:7860/api/analyze
+      - if: failure()
+        run: docker logs tray || true
+  pages:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --legacy-peer-deps && npm test && VITE_PAGES=1 npm run build
+        working-directory: frontend
+      - run: |
+          npm install --prefix runtime --ignore-scripts onnxruntime-web@1.22.0
+          cp runtime/node_modules/onnxruntime-web/dist/{ort.wasm.min.mjs,ort-wasm-simd-threaded.mjs,ort-wasm-simd-threaded.wasm} frontend/dist/
+          cp -R samples models THIRD_PARTY_NOTICES.md frontend/dist/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: frontend/dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
