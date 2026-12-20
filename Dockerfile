@@ -1,7 +1,7 @@
 FROM node:22-bookworm-slim AS ui
 WORKDIR /ui
 COPY frontend/package*.json ./
-RUN npm ci
+RUN npm ci --legacy-peer-deps
 COPY frontend/ .
 RUN npm run build
 
