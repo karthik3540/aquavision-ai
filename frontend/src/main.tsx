@@ -132,7 +132,9 @@ export function App() {
                 ? "Connecting…"
                 : count
                   ? screen
-                    ? "Models ready"
+                    ? import.meta.env.VITE_PAGES
+                      ? "Models available"
+                      : "Models ready"
                     : "Counting only"
                   : screen
                     ? "Close-ups only"
@@ -390,7 +392,16 @@ export function App() {
               ? "Photos stay on this device."
               : "Photos are processed without permanent storage."}
           </span>
-          <span>Experimental · Unvalidated on farm trays</span>
+          <span>
+            Experimental · Unvalidated on farm trays ·{" "}
+            <a
+              href="https://github.com/karthik3540/aquavision-ai/blob/main/THIRD_PARTY_NOTICES.md"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Photo credits
+            </a>
+          </span>
         </footer>
       </main>
     </>
