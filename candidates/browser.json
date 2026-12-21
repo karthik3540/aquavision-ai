@@ -1,0 +1,258 @@
+{
+  "v1-canvas": [
+    {
+      "sample": "group.jpg",
+      "python": [
+        "unable_to_assess",
+        "unable_to_assess",
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess",
+        "unable_to_assess",
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": 1,
+      "max_score_difference": 0.00446733832359314,
+      "warm_ms": 46.4,
+      "first_ms": 1258.1,
+      "js_heap": 24163923
+    },
+    {
+      "sample": "individual.jpg",
+      "python": [
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": null,
+      "warm_ms": 253.7,
+      "first_ms": 982.3,
+      "js_heap": 26467946
+    },
+    {
+      "sample": "indicators.jpg",
+      "python": [
+        "white_spot_indicators"
+      ],
+      "browser": [
+        "white_spot_indicators"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": 0.014608957082541063,
+      "warm_ms": 284.7,
+      "first_ms": 270.8,
+      "js_heap": 35444471
+    },
+    {
+      "sample": "challenge.png",
+      "python": [
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": 0,
+      "max_score_difference": 1.1920928955078125e-07,
+      "warm_ms": 98.5,
+      "first_ms": 161,
+      "js_heap": 10375546
+    }
+  ],
+  "v1-cv": [
+    {
+      "sample": "group.jpg",
+      "python": [
+        "unable_to_assess",
+        "unable_to_assess",
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess",
+        "unable_to_assess",
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": 1,
+      "max_score_difference": 0.00037294626235961914,
+      "warm_ms": 48.4,
+      "first_ms": 780.6,
+      "js_heap": 68211494
+    },
+    {
+      "sample": "individual.jpg",
+      "python": [
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": null,
+      "warm_ms": 381.9,
+      "first_ms": 1304,
+      "js_heap": 136763532
+    },
+    {
+      "sample": "indicators.jpg",
+      "python": [
+        "white_spot_indicators"
+      ],
+      "browser": [
+        "white_spot_indicators"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": 5.040943531553488e-05,
+      "warm_ms": 453,
+      "first_ms": 392.9,
+      "js_heap": 117906651
+    },
+    {
+      "sample": "challenge.png",
+      "python": [
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": 0,
+      "max_score_difference": 1.1920928955078125e-07,
+      "warm_ms": 72.9,
+      "first_ms": 76.6,
+      "js_heap": 86148236
+    }
+  ],
+  "v2-canvas": [
+    {
+      "sample": "group.jpg",
+      "python": [
+        "unable_to_assess",
+        "unable_to_assess",
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess",
+        "unable_to_assess",
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": 1,
+      "max_score_difference": 0.004073679447174072,
+      "warm_ms": 128.9,
+      "first_ms": 1564.7,
+      "js_heap": 9588930
+    },
+    {
+      "sample": "individual.jpg",
+      "python": [
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": null,
+      "warm_ms": 208.2,
+      "first_ms": 1093.8,
+      "js_heap": 26087353
+    },
+    {
+      "sample": "indicators.jpg",
+      "python": [
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": null,
+      "warm_ms": 175.5,
+      "first_ms": 285.3,
+      "js_heap": 35049514
+    },
+    {
+      "sample": "challenge.png",
+      "python": [],
+      "browser": [],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": null,
+      "warm_ms": 143.5,
+      "first_ms": 134.5,
+      "js_heap": 16895078
+    }
+  ],
+  "v2-cv": [
+    {
+      "sample": "group.jpg",
+      "python": [
+        "unable_to_assess",
+        "unable_to_assess",
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess",
+        "unable_to_assess",
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": 0,
+      "max_score_difference": 0.0006314516067504883,
+      "warm_ms": 94.1,
+      "first_ms": 909.3,
+      "js_heap": 70396647
+    },
+    {
+      "sample": "individual.jpg",
+      "python": [
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": null,
+      "warm_ms": 449.3,
+      "first_ms": 1428.2,
+      "js_heap": 82102132
+    },
+    {
+      "sample": "indicators.jpg",
+      "python": [
+        "unable_to_assess"
+      ],
+      "browser": [
+        "unable_to_assess"
+      ],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": null,
+      "warm_ms": 401.9,
+      "first_ms": 364,
+      "js_heap": 82120538
+    },
+    {
+      "sample": "challenge.png",
+      "python": [],
+      "browser": [],
+      "categories_match": true,
+      "max_box_difference_px": null,
+      "max_score_difference": null,
+      "warm_ms": 146.8,
+      "first_ms": 163.2,
+      "js_heap": 96029975
+    }
+  ]
+}
