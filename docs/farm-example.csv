@@ -1,0 +1,4 @@
+file,farm,session,split,count,phone,lighting,tray,tags,boxes
+empty.jpg,F01,L01,test,0,P1,sun,green,wet|reflective,
+pair.jpg,F01,L02,test,2,P2,shade,mesh,overlap|rotated,pair.json
+crowded.jpg,F01,L03,test,31,P1,sun,mesh,overlap|wet|blurred,

@@ -1,0 +1,30 @@
+{
+  "group_count": 416,
+  "split_class_counts": {
+    "test0": 58,
+    "train0": 287,
+    "validation0": 58,
+    "train2": 142,
+    "validation2": 28,
+    "test2": 28,
+    "train1": 235,
+    "test1": 47,
+    "validation1": 46,
+    "validation3": 32,
+    "train3": 156,
+    "test3": 32
+  },
+  "cross_split_dhash_collisions": 0,
+  "corner_validation_accuracy": 0.5365853658536586,
+  "corner_macro_f1": 0.4296120161973821,
+  "majority_validation_accuracy": 0.35365853658536583,
+  "annotations": {
+    "files": 746
+  },
+  "regions": {
+    "1. BG class 0": 510,
+    "2. WSSV class 0": 3035,
+    "4. WSSV_BG class 1": 1611,
+    "4. WSSV_BG class 0": 413
+  }
+}
