@@ -1,0 +1,1388 @@
+[
+  {
+    "kind": "single",
+    "cutoff": 0.2,
+    "utility": 0.3619393939393939,
+    "real": {
+      "images": 12,
+      "threshold": 0.2,
+      "precision": 0.3333333333333333,
+      "recall": 0.5833333333333334,
+      "AP50": 0.31491434857771494,
+      "AP50_95": 0.05558892152951559,
+      "MAE": 0.75,
+      "exact": 0.3333333333333333,
+      "consistent_counts": 0.3333333333333333,
+      "all_angles_correct": 0.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.2,
+      "precision": 0.5,
+      "recall": 0.40460526315789475,
+      "AP50": 0.29085080009520364,
+      "AP50_95": 0.09641990503284478,
+      "MAE": 7.333333333333333,
+      "exact": 0.13333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 9
+        },
+        {
+          "actual": 0,
+          "predicted": 2
+        },
+        {
+          "actual": 1,
+          "predicted": 6
+        },
+        {
+          "actual": 3,
+          "predicted": 12
+        },
+        {
+          "actual": 5,
+          "predicted": 6
+        },
+        {
+          "actual": 8,
+          "predicted": 8
+        },
+        {
+          "actual": 12,
+          "predicted": 11
+        },
+        {
+          "actual": 15,
+          "predicted": 15
+        },
+        {
+          "actual": 20,
+          "predicted": 17
+        },
+        {
+          "actual": 25,
+          "predicted": 19
+        },
+        {
+          "actual": 30,
+          "predicted": 26
+        },
+        {
+          "actual": 35,
+          "predicted": 24
+        },
+        {
+          "actual": 45,
+          "predicted": 31
+        },
+        {
+          "actual": 50,
+          "predicted": 33
+        },
+        {
+          "actual": 55,
+          "predicted": 27
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.2,
+        "precision": 0.5311004784688995,
+        "recall": 0.3801369863013699,
+        "AP50": 0.27099420680743397,
+        "AP50_95": 0.08738946642849896,
+        "MAE": 8.5,
+        "exact": 0.1
+      }
+    }
+  },
+  {
+    "kind": "single",
+    "cutoff": 0.25,
+    "utility": 0.4221455938697318,
+    "real": {
+      "images": 12,
+      "threshold": 0.25,
+      "precision": 0.4117647058823529,
+      "recall": 0.5833333333333334,
+      "AP50": 0.31491434857771494,
+      "AP50_95": 0.05558892152951559,
+      "MAE": 0.4166666666666667,
+      "exact": 0.5833333333333334,
+      "consistent_counts": 0.3333333333333333,
+      "all_angles_correct": 0.3333333333333333
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.25,
+      "precision": 0.5458715596330275,
+      "recall": 0.39144736842105265,
+      "AP50": 0.29085080009520364,
+      "AP50_95": 0.09641990503284478,
+      "MAE": 7.6,
+      "exact": 0.13333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 6
+        },
+        {
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "actual": 1,
+          "predicted": 4
+        },
+        {
+          "actual": 3,
+          "predicted": 7
+        },
+        {
+          "actual": 5,
+          "predicted": 5
+        },
+        {
+          "actual": 8,
+          "predicted": 8
+        },
+        {
+          "actual": 12,
+          "predicted": 11
+        },
+        {
+          "actual": 15,
+          "predicted": 14
+        },
+        {
+          "actual": 20,
+          "predicted": 15
+        },
+        {
+          "actual": 25,
+          "predicted": 18
+        },
+        {
+          "actual": 30,
+          "predicted": 25
+        },
+        {
+          "actual": 35,
+          "predicted": 21
+        },
+        {
+          "actual": 45,
+          "predicted": 28
+        },
+        {
+          "actual": 50,
+          "predicted": 31
+        },
+        {
+          "actual": 55,
+          "predicted": 24
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.25,
+        "precision": 0.5572916666666666,
+        "recall": 0.3664383561643836,
+        "AP50": 0.27099420680743397,
+        "AP50_95": 0.08738946642849896,
+        "MAE": 10.0,
+        "exact": 0.1
+      }
+    }
+  },
+  {
+    "kind": "single",
+    "cutoff": 0.3,
+    "utility": 0.4044897959183674,
+    "real": {
+      "images": 12,
+      "threshold": 0.3,
+      "precision": 0.4166666666666667,
+      "recall": 0.4166666666666667,
+      "AP50": 0.31491434857771494,
+      "AP50_95": 0.05558892152951559,
+      "MAE": 0.16666666666666666,
+      "exact": 0.8333333333333334,
+      "consistent_counts": 0.3333333333333333,
+      "all_angles_correct": 0.3333333333333333
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.3,
+      "precision": 0.6075268817204301,
+      "recall": 0.3717105263157895,
+      "AP50": 0.29085080009520364,
+      "AP50_95": 0.09641990503284478,
+      "MAE": 8.8,
+      "exact": 0.2,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 4
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 4
+        },
+        {
+          "actual": 3,
+          "predicted": 3
+        },
+        {
+          "actual": 5,
+          "predicted": 4
+        },
+        {
+          "actual": 8,
+          "predicted": 8
+        },
+        {
+          "actual": 12,
+          "predicted": 9
+        },
+        {
+          "actual": 15,
+          "predicted": 13
+        },
+        {
+          "actual": 20,
+          "predicted": 12
+        },
+        {
+          "actual": 25,
+          "predicted": 18
+        },
+        {
+          "actual": 30,
+          "predicted": 21
+        },
+        {
+          "actual": 35,
+          "predicted": 19
+        },
+        {
+          "actual": 45,
+          "predicted": 25
+        },
+        {
+          "actual": 50,
+          "predicted": 23
+        },
+        {
+          "actual": 55,
+          "predicted": 23
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.3,
+        "precision": 0.6107784431137725,
+        "recall": 0.3493150684931507,
+        "AP50": 0.27099420680743397,
+        "AP50_95": 0.08738946642849896,
+        "MAE": 12.5,
+        "exact": 0.0
+      }
+    }
+  },
+  {
+    "kind": "single",
+    "cutoff": 0.35,
+    "utility": 0.2977821062199715,
+    "real": {
+      "images": 12,
+      "threshold": 0.35,
+      "precision": 0.4,
+      "recall": 0.16666666666666666,
+      "AP50": 0.31491434857771494,
+      "AP50_95": 0.05558892152951559,
+      "MAE": 0.5833333333333334,
+      "exact": 0.4166666666666667,
+      "consistent_counts": 0.0,
+      "all_angles_correct": 0.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.35,
+      "precision": 0.697986577181208,
+      "recall": 0.34210526315789475,
+      "AP50": 0.29085080009520364,
+      "AP50_95": 0.09641990503284478,
+      "MAE": 10.466666666666667,
+      "exact": 0.2,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 2
+        },
+        {
+          "actual": 3,
+          "predicted": 2
+        },
+        {
+          "actual": 5,
+          "predicted": 4
+        },
+        {
+          "actual": 8,
+          "predicted": 8
+        },
+        {
+          "actual": 12,
+          "predicted": 9
+        },
+        {
+          "actual": 15,
+          "predicted": 12
+        },
+        {
+          "actual": 20,
+          "predicted": 10
+        },
+        {
+          "actual": 25,
+          "predicted": 18
+        },
+        {
+          "actual": 30,
+          "predicted": 16
+        },
+        {
+          "actual": 35,
+          "predicted": 18
+        },
+        {
+          "actual": 45,
+          "predicted": 15
+        },
+        {
+          "actual": 50,
+          "predicted": 17
+        },
+        {
+          "actual": 55,
+          "predicted": 18
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.35,
+        "precision": 0.6788321167883211,
+        "recall": 0.3184931506849315,
+        "AP50": 0.27099420680743397,
+        "AP50_95": 0.08738946642849896,
+        "MAE": 15.5,
+        "exact": 0.0
+      }
+    }
+  },
+  {
+    "kind": "single",
+    "cutoff": 0.4,
+    "utility": 0.17458937198067637,
+    "real": {
+      "images": 12,
+      "threshold": 0.4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50": 0.31491434857771494,
+      "AP50_95": 0.05558892152951559,
+      "MAE": 1.0,
+      "exact": 0.0,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 0.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.4,
+      "precision": 0.7272727272727273,
+      "recall": 0.2631578947368421,
+      "AP50": 0.29085080009520364,
+      "AP50_95": 0.09641990503284478,
+      "MAE": 12.933333333333334,
+      "exact": 0.2,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "actual": 3,
+          "predicted": 2
+        },
+        {
+          "actual": 5,
+          "predicted": 1
+        },
+        {
+          "actual": 8,
+          "predicted": 5
+        },
+        {
+          "actual": 12,
+          "predicted": 9
+        },
+        {
+          "actual": 15,
+          "predicted": 11
+        },
+        {
+          "actual": 20,
+          "predicted": 9
+        },
+        {
+          "actual": 25,
+          "predicted": 17
+        },
+        {
+          "actual": 30,
+          "predicted": 8
+        },
+        {
+          "actual": 35,
+          "predicted": 14
+        },
+        {
+          "actual": 45,
+          "predicted": 11
+        },
+        {
+          "actual": 50,
+          "predicted": 10
+        },
+        {
+          "actual": 55,
+          "predicted": 12
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.4,
+        "precision": 0.7156862745098039,
+        "recall": 0.25,
+        "AP50": 0.27099420680743397,
+        "AP50_95": 0.08738946642849896,
+        "MAE": 19.0,
+        "exact": 0.0
+      }
+    }
+  },
+  {
+    "kind": "single",
+    "cutoff": 0.45,
+    "utility": 0.12184397163120567,
+    "real": {
+      "images": 12,
+      "threshold": 0.45,
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50": 0.31491434857771494,
+      "AP50_95": 0.05558892152951559,
+      "MAE": 1.0,
+      "exact": 0.0,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 0.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.45,
+      "precision": 0.7083333333333334,
+      "recall": 0.16776315789473684,
+      "AP50": 0.29085080009520364,
+      "AP50_95": 0.09641990503284478,
+      "MAE": 15.466666666666667,
+      "exact": 0.13333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 0
+        },
+        {
+          "actual": 3,
+          "predicted": 1
+        },
+        {
+          "actual": 5,
+          "predicted": 0
+        },
+        {
+          "actual": 8,
+          "predicted": 3
+        },
+        {
+          "actual": 12,
+          "predicted": 7
+        },
+        {
+          "actual": 15,
+          "predicted": 6
+        },
+        {
+          "actual": 20,
+          "predicted": 6
+        },
+        {
+          "actual": 25,
+          "predicted": 13
+        },
+        {
+          "actual": 30,
+          "predicted": 6
+        },
+        {
+          "actual": 35,
+          "predicted": 9
+        },
+        {
+          "actual": 45,
+          "predicted": 5
+        },
+        {
+          "actual": 50,
+          "predicted": 6
+        },
+        {
+          "actual": 55,
+          "predicted": 10
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.45,
+        "precision": 0.6911764705882353,
+        "recall": 0.16095890410958905,
+        "AP50": 0.27099420680743397,
+        "AP50_95": 0.08738946642849896,
+        "MAE": 22.4,
+        "exact": 0.0
+      }
+    }
+  },
+  {
+    "kind": "single",
+    "cutoff": 0.5,
+    "utility": 0.07863945578231293,
+    "real": {
+      "images": 12,
+      "threshold": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50": 0.31491434857771494,
+      "AP50_95": 0.05558892152951559,
+      "MAE": 1.0,
+      "exact": 0.0,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 0.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.5,
+      "precision": 0.717948717948718,
+      "recall": 0.09210526315789473,
+      "AP50": 0.29085080009520364,
+      "AP50_95": 0.09641990503284478,
+      "MAE": 17.666666666666668,
+      "exact": 0.13333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 0
+        },
+        {
+          "actual": 3,
+          "predicted": 0
+        },
+        {
+          "actual": 5,
+          "predicted": 0
+        },
+        {
+          "actual": 8,
+          "predicted": 2
+        },
+        {
+          "actual": 12,
+          "predicted": 5
+        },
+        {
+          "actual": 15,
+          "predicted": 3
+        },
+        {
+          "actual": 20,
+          "predicted": 4
+        },
+        {
+          "actual": 25,
+          "predicted": 9
+        },
+        {
+          "actual": 30,
+          "predicted": 2
+        },
+        {
+          "actual": 35,
+          "predicted": 4
+        },
+        {
+          "actual": 45,
+          "predicted": 2
+        },
+        {
+          "actual": 50,
+          "predicted": 1
+        },
+        {
+          "actual": 55,
+          "predicted": 7
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.5,
+        "precision": 0.7027027027027027,
+        "recall": 0.08904109589041095,
+        "AP50": 0.27099420680743397,
+        "AP50_95": 0.08738946642849896,
+        "MAE": 25.5,
+        "exact": 0.0
+      }
+    }
+  },
+  {
+    "kind": "orbit",
+    "cutoff": 0.2,
+    "utility": 0.27432306255835665,
+    "real": {
+      "images": 12,
+      "threshold": 0.2,
+      "precision": 0.16666666666666666,
+      "recall": 0.3333333333333333,
+      "AP50": 0.1122112211221122,
+      "AP50_95": 0.03366336633663366,
+      "MAE": 1.0,
+      "exact": 0.0,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 0.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.2,
+      "precision": 0.43986254295532645,
+      "recall": 0.42105263157894735,
+      "AP50": 0.3043172833765654,
+      "AP50_95": 0.10272813559142999,
+      "MAE": 6.2,
+      "exact": 0.13333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 13
+        },
+        {
+          "actual": 0,
+          "predicted": 3
+        },
+        {
+          "actual": 1,
+          "predicted": 8
+        },
+        {
+          "actual": 3,
+          "predicted": 14
+        },
+        {
+          "actual": 5,
+          "predicted": 6
+        },
+        {
+          "actual": 8,
+          "predicted": 8
+        },
+        {
+          "actual": 12,
+          "predicted": 11
+        },
+        {
+          "actual": 15,
+          "predicted": 15
+        },
+        {
+          "actual": 20,
+          "predicted": 25
+        },
+        {
+          "actual": 25,
+          "predicted": 19
+        },
+        {
+          "actual": 30,
+          "predicted": 29
+        },
+        {
+          "actual": 35,
+          "predicted": 28
+        },
+        {
+          "actual": 45,
+          "predicted": 38
+        },
+        {
+          "actual": 50,
+          "predicted": 41
+        },
+        {
+          "actual": 55,
+          "predicted": 33
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.2,
+        "precision": 0.47346938775510206,
+        "recall": 0.3972602739726027,
+        "AP50": 0.28569258608038106,
+        "AP50_95": 0.09459114380719183,
+        "MAE": 5.9,
+        "exact": 0.1
+      }
+    }
+  },
+  {
+    "kind": "orbit",
+    "cutoff": 0.25,
+    "utility": 0.32336231884057964,
+    "real": {
+      "images": 12,
+      "threshold": 0.25,
+      "precision": 0.2,
+      "recall": 0.3333333333333333,
+      "AP50": 0.1122112211221122,
+      "AP50_95": 0.03366336633663366,
+      "MAE": 0.6666666666666666,
+      "exact": 0.3333333333333333,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 0.3333333333333333
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.25,
+      "precision": 0.46863468634686345,
+      "recall": 0.41776315789473684,
+      "AP50": 0.3043172833765654,
+      "AP50_95": 0.10272813559142999,
+      "MAE": 5.8,
+      "exact": 0.13333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 11
+        },
+        {
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "actual": 1,
+          "predicted": 7
+        },
+        {
+          "actual": 3,
+          "predicted": 11
+        },
+        {
+          "actual": 5,
+          "predicted": 5
+        },
+        {
+          "actual": 8,
+          "predicted": 8
+        },
+        {
+          "actual": 12,
+          "predicted": 11
+        },
+        {
+          "actual": 15,
+          "predicted": 14
+        },
+        {
+          "actual": 20,
+          "predicted": 21
+        },
+        {
+          "actual": 25,
+          "predicted": 19
+        },
+        {
+          "actual": 30,
+          "predicted": 28
+        },
+        {
+          "actual": 35,
+          "predicted": 27
+        },
+        {
+          "actual": 45,
+          "predicted": 37
+        },
+        {
+          "actual": 50,
+          "predicted": 39
+        },
+        {
+          "actual": 55,
+          "predicted": 32
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.25,
+        "precision": 0.49356223175965663,
+        "recall": 0.3938356164383562,
+        "AP50": 0.28569258608038106,
+        "AP50_95": 0.09459114380719183,
+        "MAE": 6.1,
+        "exact": 0.1
+      }
+    }
+  },
+  {
+    "kind": "orbit",
+    "cutoff": 0.3,
+    "utility": 0.3802635740643121,
+    "real": {
+      "images": 12,
+      "threshold": 0.3,
+      "precision": 0.25,
+      "recall": 0.3333333333333333,
+      "AP50": 0.1122112211221122,
+      "AP50_95": 0.03366336633663366,
+      "MAE": 0.3333333333333333,
+      "exact": 0.6666666666666666,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 0.6666666666666666
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.3,
+      "precision": 0.5294117647058824,
+      "recall": 0.4144736842105263,
+      "AP50": 0.3043172833765654,
+      "AP50_95": 0.10272813559142999,
+      "MAE": 6.533333333333333,
+      "exact": 0.13333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 8
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 6
+        },
+        {
+          "actual": 3,
+          "predicted": 6
+        },
+        {
+          "actual": 5,
+          "predicted": 4
+        },
+        {
+          "actual": 8,
+          "predicted": 8
+        },
+        {
+          "actual": 12,
+          "predicted": 11
+        },
+        {
+          "actual": 15,
+          "predicted": 14
+        },
+        {
+          "actual": 20,
+          "predicted": 18
+        },
+        {
+          "actual": 25,
+          "predicted": 19
+        },
+        {
+          "actual": 30,
+          "predicted": 26
+        },
+        {
+          "actual": 35,
+          "predicted": 24
+        },
+        {
+          "actual": 45,
+          "predicted": 33
+        },
+        {
+          "actual": 50,
+          "predicted": 32
+        },
+        {
+          "actual": 55,
+          "predicted": 29
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.3,
+        "precision": 0.5428571428571428,
+        "recall": 0.3904109589041096,
+        "AP50": 0.28569258608038106,
+        "AP50_95": 0.09459114380719183,
+        "MAE": 8.2,
+        "exact": 0.0
+      }
+    }
+  },
+  {
+    "kind": "orbit",
+    "cutoff": 0.35,
+    "utility": 0.43714285714285706,
+    "real": {
+      "images": 12,
+      "threshold": 0.35,
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "AP50": 0.1122112211221122,
+      "AP50_95": 0.03366336633663366,
+      "MAE": 0.0,
+      "exact": 1.0,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 1.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.35,
+      "precision": 0.6,
+      "recall": 0.39473684210526316,
+      "AP50": 0.3043172833765654,
+      "AP50_95": 0.10272813559142999,
+      "MAE": 7.866666666666666,
+      "exact": 0.13333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 3
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 3
+        },
+        {
+          "actual": 3,
+          "predicted": 5
+        },
+        {
+          "actual": 5,
+          "predicted": 4
+        },
+        {
+          "actual": 8,
+          "predicted": 8
+        },
+        {
+          "actual": 12,
+          "predicted": 10
+        },
+        {
+          "actual": 15,
+          "predicted": 13
+        },
+        {
+          "actual": 20,
+          "predicted": 17
+        },
+        {
+          "actual": 25,
+          "predicted": 19
+        },
+        {
+          "actual": 30,
+          "predicted": 22
+        },
+        {
+          "actual": 35,
+          "predicted": 22
+        },
+        {
+          "actual": 45,
+          "predicted": 23
+        },
+        {
+          "actual": 50,
+          "predicted": 26
+        },
+        {
+          "actual": 55,
+          "predicted": 25
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.35,
+        "precision": 0.5966850828729282,
+        "recall": 0.3698630136986301,
+        "AP50": 0.28569258608038106,
+        "AP50_95": 0.09459114380719183,
+        "MAE": 11.1,
+        "exact": 0.0
+      }
+    }
+  },
+  {
+    "kind": "orbit",
+    "cutoff": 0.4,
+    "utility": 0.22117400419287214,
+    "real": {
+      "images": 12,
+      "threshold": 0.4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50": 0.1122112211221122,
+      "AP50_95": 0.03366336633663366,
+      "MAE": 1.0,
+      "exact": 0.0,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 0.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.4,
+      "precision": 0.6473988439306358,
+      "recall": 0.3684210526315789,
+      "AP50": 0.3043172833765654,
+      "AP50_95": 0.10272813559142999,
+      "MAE": 8.733333333333333,
+      "exact": 0.3333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "actual": 3,
+          "predicted": 3
+        },
+        {
+          "actual": 5,
+          "predicted": 2
+        },
+        {
+          "actual": 8,
+          "predicted": 8
+        },
+        {
+          "actual": 12,
+          "predicted": 10
+        },
+        {
+          "actual": 15,
+          "predicted": 13
+        },
+        {
+          "actual": 20,
+          "predicted": 17
+        },
+        {
+          "actual": 25,
+          "predicted": 19
+        },
+        {
+          "actual": 30,
+          "predicted": 18
+        },
+        {
+          "actual": 35,
+          "predicted": 20
+        },
+        {
+          "actual": 45,
+          "predicted": 20
+        },
+        {
+          "actual": 50,
+          "predicted": 20
+        },
+        {
+          "actual": 55,
+          "predicted": 22
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.4,
+        "precision": 0.6273291925465838,
+        "recall": 0.3458904109589041,
+        "AP50": 0.28569258608038106,
+        "AP50_95": 0.09459114380719183,
+        "MAE": 13.1,
+        "exact": 0.0
+      }
+    }
+  },
+  {
+    "kind": "orbit",
+    "cutoff": 0.45,
+    "utility": 0.1841025641025641,
+    "real": {
+      "images": 12,
+      "threshold": 0.45,
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50": 0.1122112211221122,
+      "AP50_95": 0.03366336633663366,
+      "MAE": 1.0,
+      "exact": 0.0,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 0.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.45,
+      "precision": 0.704,
+      "recall": 0.2894736842105263,
+      "AP50": 0.3043172833765654,
+      "AP50_95": 0.10272813559142999,
+      "MAE": 11.933333333333334,
+      "exact": 0.2,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "actual": 3,
+          "predicted": 1
+        },
+        {
+          "actual": 5,
+          "predicted": 1
+        },
+        {
+          "actual": 8,
+          "predicted": 6
+        },
+        {
+          "actual": 12,
+          "predicted": 9
+        },
+        {
+          "actual": 15,
+          "predicted": 10
+        },
+        {
+          "actual": 20,
+          "predicted": 13
+        },
+        {
+          "actual": 25,
+          "predicted": 17
+        },
+        {
+          "actual": 30,
+          "predicted": 10
+        },
+        {
+          "actual": 35,
+          "predicted": 14
+        },
+        {
+          "actual": 45,
+          "predicted": 11
+        },
+        {
+          "actual": 50,
+          "predicted": 15
+        },
+        {
+          "actual": 55,
+          "predicted": 17
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.45,
+        "precision": 0.6923076923076923,
+        "recall": 0.2773972602739726,
+        "AP50": 0.28569258608038106,
+        "AP50_95": 0.09459114380719183,
+        "MAE": 17.5,
+        "exact": 0.0
+      }
+    }
+  },
+  {
+    "kind": "orbit",
+    "cutoff": 0.5,
+    "utility": 0.13153913808267367,
+    "real": {
+      "images": 12,
+      "threshold": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "AP50": 0.1122112211221122,
+      "AP50_95": 0.03366336633663366,
+      "MAE": 1.0,
+      "exact": 0.0,
+      "consistent_counts": 1.0,
+      "all_angles_correct": 0.0
+    },
+    "synthetic": {
+      "images": 15,
+      "threshold": 0.5,
+      "precision": 0.7466666666666667,
+      "recall": 0.18421052631578946,
+      "AP50": 0.3043172833765654,
+      "AP50_95": 0.10272813559142999,
+      "MAE": 15.266666666666667,
+      "exact": 0.13333333333333333,
+      "by_scene": [
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "actual": 1,
+          "predicted": 0
+        },
+        {
+          "actual": 3,
+          "predicted": 1
+        },
+        {
+          "actual": 5,
+          "predicted": 0
+        },
+        {
+          "actual": 8,
+          "predicted": 4
+        },
+        {
+          "actual": 12,
+          "predicted": 7
+        },
+        {
+          "actual": 15,
+          "predicted": 6
+        },
+        {
+          "actual": 20,
+          "predicted": 9
+        },
+        {
+          "actual": 25,
+          "predicted": 14
+        },
+        {
+          "actual": 30,
+          "predicted": 7
+        },
+        {
+          "actual": 35,
+          "predicted": 8
+        },
+        {
+          "actual": 45,
+          "predicted": 4
+        },
+        {
+          "actual": 50,
+          "predicted": 4
+        },
+        {
+          "actual": 55,
+          "predicted": 11
+        }
+      ],
+      "overlap_scenes": {
+        "images": 10,
+        "threshold": 0.5,
+        "precision": 0.7285714285714285,
+        "recall": 0.17465753424657535,
+        "AP50": 0.28569258608038106,
+        "AP50_95": 0.09459114380719183,
+        "MAE": 22.2,
+        "exact": 0.0
+      }
+    }
+  }
+]

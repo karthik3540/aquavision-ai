@@ -1,0 +1,261 @@
+{
+  "fit": {
+    "ridge": 2000,
+    "temperature": 0.2554101199418287,
+    "before": {
+      "ece10": 0.24431247988234406,
+      "nll": 1.1274528226204341,
+      "brier": 0.6079561788934248
+    },
+    "after": {
+      "ece10": 0.08194672384970336,
+      "nll": 0.8592197756476331,
+      "brier": 0.48479286176863906
+    },
+    "validation_nll": {
+      "100": 0.9121301132287206,
+      "500": 0.8724901608242873,
+      "2000": 0.8592197756476331,
+      "8000": 0.8763279312059762
+    }
+  },
+  "validation_curve": [
+    {
+      "threshold": 0.7,
+      "accepted_count": 80,
+      "accepted_accuracy": 0.7875,
+      "coverage": 0.4878048780487805,
+      "abnormal_called_clear": 8
+    },
+    {
+      "threshold": 0.75,
+      "accepted_count": 62,
+      "accepted_accuracy": 0.8387096774193549,
+      "coverage": 0.3780487804878049,
+      "abnormal_called_clear": 6
+    },
+    {
+      "threshold": 0.8,
+      "accepted_count": 48,
+      "accepted_accuracy": 0.9166666666666666,
+      "coverage": 0.29268292682926833,
+      "abnormal_called_clear": 3
+    },
+    {
+      "threshold": 0.825,
+      "accepted_count": 43,
+      "accepted_accuracy": 0.9302325581395349,
+      "coverage": 0.2621951219512195,
+      "abnormal_called_clear": 3
+    },
+    {
+      "threshold": 0.85,
+      "accepted_count": 36,
+      "accepted_accuracy": 0.9166666666666666,
+      "coverage": 0.2195121951219512,
+      "abnormal_called_clear": 3
+    },
+    {
+      "threshold": 0.875,
+      "accepted_count": 30,
+      "accepted_accuracy": 0.9666666666666667,
+      "coverage": 0.18292682926829262,
+      "abnormal_called_clear": 1
+    },
+    {
+      "threshold": 0.9,
+      "accepted_count": 22,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.13414634146341464,
+      "abnormal_called_clear": 0
+    },
+    {
+      "threshold": 0.925,
+      "accepted_count": 14,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.08536585365853655,
+      "abnormal_called_clear": 0
+    },
+    {
+      "threshold": 0.95,
+      "accepted_count": 5,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.030487804878048808,
+      "abnormal_called_clear": 0
+    },
+    {
+      "threshold": 0.975,
+      "accepted_count": 0,
+      "accepted_accuracy": null,
+      "coverage": 0.0,
+      "abnormal_called_clear": 0
+    }
+  ],
+  "passes_validation": true,
+  "validation": {
+    "healthy": {
+      "precision": 0.7,
+      "recall": 0.7241379310344828,
+      "f1-score": 0.711864406779661,
+      "support": 58.0
+    },
+    "wssv": {
+      "precision": 0.6296296296296297,
+      "recall": 0.7391304347826086,
+      "f1-score": 0.68,
+      "support": 46.0
+    },
+    "bg": {
+      "precision": 0.25,
+      "recall": 0.07142857142857142,
+      "f1-score": 0.1111111111111111,
+      "support": 28.0
+    },
+    "bgwssv": {
+      "precision": 0.5238095238095238,
+      "recall": 0.6875,
+      "f1-score": 0.5945945945945946,
+      "support": 32.0
+    },
+    "accuracy": 0.6097560975609756,
+    "macro avg": {
+      "precision": 0.5258597883597883,
+      "recall": 0.5555492343114157,
+      "f1-score": 0.5243925281213417,
+      "support": 164.0
+    },
+    "weighted avg": {
+      "precision": 0.5690540714930958,
+      "recall": 0.6097560975609756,
+      "f1-score": 0.5774772788497469,
+      "support": 164.0
+    },
+    "confusion_matrix": [
+      [
+        42,
+        10,
+        3,
+        3
+      ],
+      [
+        1,
+        34,
+        0,
+        11
+      ],
+      [
+        17,
+        3,
+        2,
+        6
+      ],
+      [
+        0,
+        7,
+        3,
+        22
+      ]
+    ],
+    "false_negative_rate": 0.16981132075471697,
+    "false_positive_rate": 0.27586206896551724,
+    "unable_rate": 0.7804878048780488,
+    "accepted_count": 36,
+    "accepted_accuracy": 0.9166666666666666,
+    "threshold": 0.85,
+    "calibration": {
+      "ece10": 0.08687431365251541,
+      "nll": 0.8594470024108887,
+      "brier": 0.48506914136347645
+    },
+    "quality_rejections": {
+      "uncertain": 128
+    },
+    "coverage": 0.2195121951219512,
+    "mean_ms": 102.80803903346745,
+    "p95_ms": 207.0377097930759,
+    "abnormal_called_clear": 3
+  },
+  "test": {
+    "healthy": {
+      "precision": 0.71875,
+      "recall": 0.7931034482758621,
+      "f1-score": 0.7540983606557377,
+      "support": 58.0
+    },
+    "wssv": {
+      "precision": 0.5964912280701754,
+      "recall": 0.723404255319149,
+      "f1-score": 0.6538461538461539,
+      "support": 47.0
+    },
+    "bg": {
+      "precision": 0.9,
+      "recall": 0.32142857142857145,
+      "f1-score": 0.47368421052631576,
+      "support": 28.0
+    },
+    "bgwssv": {
+      "precision": 0.6176470588235294,
+      "recall": 0.65625,
+      "f1-score": 0.6363636363636364,
+      "support": 32.0
+    },
+    "accuracy": 0.6666666666666666,
+    "macro avg": {
+      "precision": 0.7082220717234262,
+      "recall": 0.6235465687558956,
+      "f1-score": 0.6294980903479609,
+      "support": 165.0
+    },
+    "weighted avg": {
+      "precision": 0.6950745066766739,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6551228388313649,
+      "support": 165.0
+    },
+    "confusion_matrix": [
+      [
+        46,
+        11,
+        1,
+        0
+      ],
+      [
+        1,
+        34,
+        0,
+        12
+      ],
+      [
+        17,
+        1,
+        9,
+        1
+      ],
+      [
+        0,
+        11,
+        0,
+        21
+      ]
+    ],
+    "false_negative_rate": 0.16822429906542055,
+    "false_positive_rate": 0.20689655172413793,
+    "unable_rate": 0.8303030303030303,
+    "accepted_count": 28,
+    "accepted_accuracy": 0.9642857142857143,
+    "threshold": 0.85,
+    "calibration": {
+      "ece10": 0.12185732275247574,
+      "nll": 0.7780357599258423,
+      "brier": 0.4397504051240435
+    },
+    "quality_rejections": {
+      "uncertain": 137
+    },
+    "coverage": 0.16969696969696968,
+    "mean_ms": 98.73508970168504,
+    "p95_ms": 140.08892029523838,
+    "abnormal_called_clear": 0
+  }
+}

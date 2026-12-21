@@ -60,8 +60,11 @@ class Detector:
         ] != [1, 5]:
             raise ValueError("Expected single class NCHW 640 object detector")
         self.name = source.name
+        self.threshold = THRESHOLD
 
-    def detect(self, image, threshold=THRESHOLD):
+    def detect(self, image, threshold=None):
+        if threshold is None:
+            threshold = self.threshold
         batch, transform = letterbox(image)
         (raw,) = self.session.run(None, {self.name: batch})
         return decode(raw, transform, image.shape, threshold)

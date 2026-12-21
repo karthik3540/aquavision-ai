@@ -1,0 +1,43 @@
+{
+  "detection": {
+    "version": "av-detection-v2-rc1",
+    "sha256": "897a9ff2ae987312e60fde6894117ba3d5638c476d83ba0cc2b3e74495406262",
+    "url": "https://raw.githubusercontent.com/karthik3540/aquavision-ai/feature/model-improvements-v2/candidates/v2/detection/model.onnx",
+    "license": "CC BY 4.0 data, see THIRD_PARTY_NOTICES.md",
+    "threshold": 0.35,
+    "architecture": "Center CNN, four-view quarter-turn ensemble",
+    "dataset": "10.17632/h8tcn6ykky.2",
+    "input": "RGB 640 NCHW /255, letterbox 114",
+    "classes": [
+      "prawn"
+    ],
+    "metrics": "candidates/v2/detection/metrics.json",
+    "training_date": "2026-12-21",
+    "output": "1x5x6400 xywh, score",
+    "validation": "metrics.json / validation",
+    "test": "metrics.json / v2",
+    "limitations": "Experimental. No real check-tray validation. Not promoted."
+  },
+  "classification": {
+    "version": "av-classification-v2-rc1",
+    "sha256": "dd3529fb4e8fa2b220f0a8ead1de78165c2e69b60a3ba121da29ee113aa1bbcb",
+    "url": "https://raw.githubusercontent.com/karthik3540/aquavision-ai/feature/model-improvements-v2/candidates/v2/classification/model.onnx",
+    "license": "CC BY 4.0 data, see THIRD_PARTY_NOTICES.md",
+    "threshold": 0.85,
+    "architecture": "Frozen EfficientNet-B0, intermediate mean/max pooling, calibrated ridge head",
+    "dataset": "10.17632/jhrtdj9txm.3",
+    "input": "RGB 224 NCHW ImageNet mean/std, centered padding",
+    "classes": [
+      "healthy",
+      "wssv",
+      "bg",
+      "bg_wssv"
+    ],
+    "metrics": "candidates/v2/classification/metrics.json",
+    "training_date": "2026-12-21",
+    "output": "Nx4 calibrated logits",
+    "validation": "metrics.json / validation",
+    "test": "metrics.json / test",
+    "limitations": "Experimental. No real check-tray validation. Not promoted."
+  }
+}
