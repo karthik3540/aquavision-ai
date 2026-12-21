@@ -133,3 +133,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Phase 2 experimental modifications
+
+The detection candidate was fine-tuned on the original CC BY 4.0 source plus nine new hand-marked subjects from the same DB2 collection. Classification candidates modify EfficientNet-B0 by adding pooled intermediate features, replacing the output head or tuning the final convolution on ShrimpDiseaseImageBD. The optional benchmark uses @techstark/opencv-js 4.10.0-release.1 (Apache 2.0) locally. It is not distributed on the public website.

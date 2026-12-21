@@ -80,3 +80,13 @@ node frontend/tests/live.mjs
 
 The last two commands require Chrome. The first browser test uses isolated API fixtures. The live test submits two public samples through the real UI, checks reassessment and reads the downloaded report. Pass http://127.0.0.1:7860/ as its argument to exercise a running local API instead.
 
+
+## Phase 2 research branch
+
+[Model comparison](docs/model-comparison-v2.md) · [Source audit](docs/dataset-research-v2.md) · [Dataset checks](docs/dataset-quality-v2.md) · [First 100 tray photographs](docs/farm-data-collection-guide.md)
+
+The live site remains on v1. Candidates in candidates/v2 are for evaluation only. The rotation ensemble improved simulated high-density counting but regressed on original single-prawn photographs. The screening candidate rejected more photos. No model has been validated on a real tray set.
+
+[Open detection v2 in Colab](https://colab.research.google.com/github/karthik3540/aquavision-ai/blob/feature/model-improvements-v2/notebooks/AquaVision_Detection_Training_V2.ipynb) · [Open screening v2 in Colab](https://colab.research.google.com/github/karthik3540/aquavision-ai/blob/feature/model-improvements-v2/notebooks/AquaVision_Health_Training_V2.ipynb)
+
+Local training used Python 3.14, PyTorch CPU and ONNX Runtime. Use requirements-training.txt in an isolated training environment. The notebooks have not been executed in hosted Colab. Their scripts ran locally. Public tests contain no user photographs. Keep local runs, reports, archives and credentials outside Git.

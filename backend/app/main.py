@@ -31,6 +31,12 @@ def load_models(folder):
                 raise ValueError('Model checksum mismatch')
             module=importlib.import_module(f'ml.{key}.inference')
             engine=getattr(module,cls)(path)
+            threshold=float(entry['threshold'])
+            if not 0 < threshold <= 1:
+                raise ValueError('Invalid threshold')
+            if key == 'classification' and abs(engine.threshold-threshold) > 1e-6:
+                raise ValueError('Classifier metadata mismatch')
+            engine.threshold=threshold
             engine.revision=entry['version']
             engines[key]=engine
         except Exception as exc:

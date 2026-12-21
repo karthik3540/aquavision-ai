@@ -1,0 +1,73 @@
+{
+  "validation_loss": [
+    0.8966299891471863,
+    0.894012987613678,
+    0.9013872146606445,
+    0.8940998315811157
+  ],
+  "temperature": 1.2679430158174225,
+  "passes_validation": false,
+  "cut": 0.85,
+  "validation_before_quality": [
+    {
+      "threshold": 0.85,
+      "accuracy": 0.6341463414634146,
+      "accepted_count": 25,
+      "accepted_accuracy": 0.96,
+      "abnormal_called_clear": 1,
+      "calibration": {
+        "ece10": 0.08016787469387054,
+        "nll": 0.8790127635002136,
+        "brier": 0.48887571297916826
+      }
+    },
+    {
+      "threshold": 0.875,
+      "accuracy": 0.6341463414634146,
+      "accepted_count": 21,
+      "accepted_accuracy": 0.9523809523809523,
+      "abnormal_called_clear": 1,
+      "calibration": {
+        "ece10": 0.08016787469387054,
+        "nll": 0.8790127635002136,
+        "brier": 0.48887571297916826
+      }
+    },
+    {
+      "threshold": 0.9,
+      "accuracy": 0.6341463414634146,
+      "accepted_count": 17,
+      "accepted_accuracy": 1.0,
+      "abnormal_called_clear": 0,
+      "calibration": {
+        "ece10": 0.08016787469387054,
+        "nll": 0.8790127635002136,
+        "brier": 0.48887571297916826
+      }
+    },
+    {
+      "threshold": 0.925,
+      "accuracy": 0.6341463414634146,
+      "accepted_count": 9,
+      "accepted_accuracy": 1.0,
+      "abnormal_called_clear": 0,
+      "calibration": {
+        "ece10": 0.08016787469387054,
+        "nll": 0.8790127635002136,
+        "brier": 0.48887571297916826
+      }
+    },
+    {
+      "threshold": 0.95,
+      "accuracy": 0.6341463414634146,
+      "accepted_count": 7,
+      "accepted_accuracy": 1.0,
+      "abnormal_called_clear": 0,
+      "calibration": {
+        "ece10": 0.08016787469387054,
+        "nll": 0.8790127635002136,
+        "brier": 0.48887571297916826
+      }
+    }
+  ]
+}

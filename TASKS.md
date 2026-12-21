@@ -13,3 +13,13 @@
 - [ ] Hosted Colab execution. Local CPU training completed
 - [ ] Local Docker Desktop restart after host WSL timeout. Use the local Python build meanwhile
 
+
+## Phase 2
+- [x] Preserve v1 tag and create independent candidate registry
+- [x] Reproduce both original test benchmarks and export CPU-trained alternatives
+- [x] Compare real and simulated performance separately, including rotated and overlapping arrangements
+- [x] Exercise both model pairs in Chrome and compare Python predictions
+- [x] Add local count-only, box and visible-sign evaluation and sample annotation CSV
+- [ ] Acquire authorized Roboflow COCO export and visually review entity and overlap labels
+- [ ] Verify both notebooks on a fresh hosted Colab runtime
+- [ ] Require independent raw tray validation before promotion

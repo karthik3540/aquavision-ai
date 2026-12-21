@@ -1,3 +1,4 @@
+import { resample, roundEven } from "./cvParity";
 // GitHub Pages adapter. No user image leaves this browser.
 import { categories, validate, type Screen } from "./api";
 type Box = [number, number, number, number];
@@ -29,7 +30,7 @@ async function load(key: string) {
   return async (input: Float32Array, size: number) => {
     const output = await session.run({
       [session.inputNames[0]]: new ort.Tensor("float32", input, [
-        1,
+        input.length / (3 * size * size),
         3,
         size,
         size,
@@ -50,10 +51,11 @@ function model(key: string) {
   return sessions.get(key)!;
 }
 function pixels(image: HTMLImageElement, a: Area, size: number) {
+  if (import.meta.env.VITE_CV) return resample(image, a, size);
   const canvas = document.createElement("canvas");
   const scale = size / Math.max(a.w, a.h);
-  const w = (canvas.width = Math.max(1, Math.round(a.w * scale))),
-    h = (canvas.height = Math.max(1, Math.round(a.h * scale)));
+  const w = (canvas.width = Math.max(1, roundEven(a.w * scale))),
+    h = (canvas.height = Math.max(1, roundEven(a.h * scale)));
   const ctx = canvas.getContext("2d")!;
   ctx.imageSmoothingQuality = "high";
   ctx.drawImage(image, a.x, a.y, a.w, a.h, 0, 0, w, h);
@@ -117,16 +119,21 @@ async function detect(image: HTMLImageElement, a: Area) {
   const candidates: { bounding_box: Box; detection_confidence: number }[] = [];
   for (let i = 0; i < n; i++) {
     const score = data[4 * n + i];
-    if (score < (manifest.detection.threshold ?? 0.3)) continue;
+    if (
+      !Number.isFinite(score) ||
+      score > 1 ||
+      score < (manifest.detection.threshold ?? 0.3)
+    )
+      continue;
     const x = ((data[i] - p.left) * a.w) / p.w,
       y = ((data[i + n] - p.top) * a.h) / p.h;
     const dx = (data[i + 2 * n] * a.w) / p.w / 2,
       dy = (data[i + 3 * n] * a.h) / p.h / 2;
     const box: Box = [
-      Math.max(0, Math.round(x - dx)),
-      Math.max(0, Math.round(y - dy)),
-      Math.min(a.w, Math.round(x + dx)),
-      Math.min(a.h, Math.round(y + dy)),
+      Math.max(0, roundEven(x - dx)),
+      Math.max(0, roundEven(y - dy)),
+      Math.min(a.w, roundEven(x + dx)),
+      Math.min(a.h, roundEven(y + dy)),
     ];
     if (box[2] - box[0] >= 3 && box[3] - box[1] >= 3)
       candidates.push({ bounding_box: box, detection_confidence: score });
@@ -157,11 +164,11 @@ function unable(quality_status: string, msg: string): Screen {
     warnings: [msg],
   };
 }
-async function screen(
+function prepareCrop(
   image: HTMLImageElement,
   a: Area,
   blocked = false,
-): Promise<Screen> {
+): Screen | Float32Array {
   if (Math.min(a.w, a.h) < 64 || Math.max(a.w, a.h) < 150)
     return unable("too_small", "Move closer to the prawn.");
   if (blocked)
@@ -171,9 +178,12 @@ async function screen(
     return unable("poor_visibility", "Use even light without glare.");
   if (q.blur < 28)
     return unable("blurred", "Refocus and hold the camera steady.");
-  const logits: Float32Array = await (
-    await model("classification")
-  )(tensor(pixels(image, a, 224), 224), 224);
+  return tensor(pixels(image, a, 224), 224);
+}
+
+function interpret(logits: Float32Array): Screen {
+  if (logits.length !== 4 || !logits.every(Number.isFinite))
+    throw Error("Invalid classifier output.");
   const max = Math.max(...logits);
   const score =
     1 / Array.from(logits, (v) => Math.exp(v - max)).reduce((a, b) => a + b);
@@ -188,6 +198,27 @@ async function screen(
     warnings: [],
   };
 }
+// Keep preprocessing failures in place and cap the temporary tensor at four crops.
+export async function classifyBatch(
+  inputs: (Float32Array | Screen)[],
+): Promise<Screen[]> {
+  const eligible = inputs.filter(
+    (x): x is Float32Array => x instanceof Float32Array,
+  );
+  if (!eligible.length) return inputs as Screen[];
+  const stride = 224 * 224 * 3;
+  const batch = new Float32Array(eligible.length * stride);
+  eligible.forEach((arr, i) => batch.set(arr, i * stride));
+  const logits: Float32Array = await (
+    await model("classification")
+  )(batch, 224);
+  if (logits.length !== eligible.length * 4) throw Error("Invalid batch size.");
+  let i = 0;
+  return inputs.map((x) =>
+    x instanceof Float32Array ? interpret(logits.slice(i * 4, ++i * 4)) : x,
+  );
+}
+
 export async function run<T>(path: string, file?: File): Promise<T> {
   if (path === "samples") return (await get("samples/index.json")).json();
   manifest ??= await (await get("models/manifest.json")).json();
@@ -208,7 +239,8 @@ export async function run<T>(path: string, file?: File): Promise<T> {
     const w = image.naturalWidth,
       h = image.naturalHeight,
       a = { x: 0, y: 0, w, h };
-    if (path === "health-screen") return (await screen(image, a)) as T;
+    if (path === "health-screen")
+      return (await classifyBatch([prepareCrop(image, a)]))[0] as T;
     const q = quality(image, a);
     if (Math.min(w, h) < 160 || q.contrast < 6 || q.blur < 2)
       throw Error(
@@ -226,38 +258,54 @@ export async function run<T>(path: string, file?: File): Promise<T> {
     const summary = Object.fromEntries(
       Object.keys(categories).map((k) => [k, 0]),
     );
-    const prawns = [];
+    const prawns: import("./api").Prawn[] = [];
     let screening = !!manifest.classification;
-    for (const d of detections) {
-      const box = d.bounding_box,
-        [l, t, r, b] = box;
-      const dx = Math.round((r - l) * 0.08),
-        dy = Math.round((b - t) * 0.08),
-        x = Math.max(0, l - dx),
-        y = Math.max(0, t - dy);
-      const blocked =
-        !l ||
-        !t ||
-        r === w ||
-        b === h ||
-        detections.some(
-          (k) =>
-            k !== d && intersection(k.bounding_box, box) / area(box) > 0.25,
-        );
-      let result = unable("not_screened", "Screening unavailable.");
+    for (let startIndex = 0; startIndex < detections.length; startIndex += 4) {
+      const chunk = detections.slice(startIndex, startIndex + 4);
+      let results: Screen[] = chunk.map(() =>
+        unable("not_screened", "Screening unavailable."),
+      );
       if (screening)
         try {
-          result = await screen(
-            image,
-            { x, y, w: Math.min(w, r + dx) - x, h: Math.min(h, b + dy) - y },
-            blocked,
+          results = await classifyBatch(
+            chunk.map((d) => {
+              const box = d.bounding_box,
+                [l, t, r, b] = box;
+              const dx = roundEven((r - l) * 0.08),
+                dy = roundEven((b - t) * 0.08),
+                x = Math.max(0, l - dx),
+                y = Math.max(0, t - dy);
+              const blocked =
+                !l ||
+                !t ||
+                r === w ||
+                b === h ||
+                detections.some(
+                  (k) =>
+                    k !== d &&
+                    intersection(k.bounding_box, box) / area(box) > 0.25,
+                );
+              return prepareCrop(
+                image,
+                {
+                  x,
+                  y,
+                  w: Math.min(w, r + dx) - x,
+                  h: Math.min(h, b + dy) - y,
+                },
+                blocked,
+              );
+            }),
           );
         } catch {
           screening = false;
           warnings.push("Screening failed. Check connection and retry.");
         }
-      summary[result.screening_category]++;
-      prawns.push({ id: prawns.length + 1, ...d, ...result });
+      chunk.forEach((d, i) => {
+        const result = results[i];
+        summary[result.screening_category]++;
+        prawns.push({ id: prawns.length + 1, ...d, ...result });
+      });
     }
     return {
       analysis_id: crypto.randomUUID(),
@@ -269,7 +317,7 @@ export async function run<T>(path: string, file?: File): Promise<T> {
       summary,
       warnings,
       screening_performed: screening,
-      processing_time_ms: Math.round(performance.now() - start),
+      processing_time_ms: roundEven(performance.now() - start),
       model_versions: {
         detection: manifest.detection.version,
         classification: manifest.classification?.version ?? null,
