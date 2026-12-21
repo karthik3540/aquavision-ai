@@ -3,3 +3,7 @@ Vite React TypeScript → same-origin FastAPI → two independent CPU modules ml
 ## API
 GET /health → {"status":"ok"} and /api/model-info → {"detection":{"available":bool,"version":string|null},"classification":same}. GET /api/samples → [{"title":string,"url":string,"mode":"tray"|"closeup"}].
 POST multipart field file JPEG PNG WebP max 12 MiB 24 MP to /api/analyze or /api/count → user illustrative JSON with additional width,height,screening_performed:boolean. summary always object of five keys (all unable if counting alone), model_versions nullable values, classification_confidence nullable. No stored images. UI generates overlays, crops and downloads client side. POST /api/health-screen same file → Screen JSON for one closeup. On errors {"detail":string}, 503 if required model unavailable. No simulated stage timers. Visual screening only, no diagnosis. 
+
+## Phase 2
+
+The branch adds a non-production candidate pair in candidates/v2. MODEL_DIR selects one manifest and both checksum-verified artifacts for local API inference. Candidate detection emits 6,400 proposals at score threshold 0.35, preserving RGB and xywh conventions. A batch of up to four valid crops can use the browser classifier. Desktop and mobile-width tests use the normal UI. The laboratory harness loads the same TypeScript module with known model and photo bytes, plus optional OpenCV.js. No public deployment reads the candidate directory.
