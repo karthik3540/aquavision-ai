@@ -153,9 +153,12 @@ export function App() {
                 : "Check tray analysis"}
             </h1>
             <p>
+              {!close && models?.detection.version && (
+                <strong>Detector {models.detection.version} · </strong>
+              )}
               {result
                 ? "Experimental results. Verify each prediction before relying on it."
-                : "Count prawns and screen for visible abnormalities from one photo."}
+                : "Frame the full tray. Very small prawns may be skipped."}
             </p>
           </div>
           <ol>

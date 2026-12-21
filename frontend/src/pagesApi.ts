@@ -16,7 +16,10 @@ async function load(key: string) {
   const ort = await import(/* @vite-ignore */ url);
   ort.env.wasm.numThreads = 1;
   ort.env.wasm.wasmPaths = base;
-  const data = await (await get("models/" + key + "/model.onnx")).arrayBuffer();
+  const folder = key === "detection" ? "tray-1" : key;
+  const data = await (
+    await get("models/" + folder + "/model.onnx")
+  ).arrayBuffer();
   const hash = Array.from(
     new Uint8Array(await crypto.subtle.digest("SHA-256", data)),
     (x) => x.toString(16).padStart(2, "0"),
@@ -190,7 +193,7 @@ async function screen(
 }
 export async function run<T>(path: string, file?: File): Promise<T> {
   if (path === "samples") return (await get("samples/index.json")).json();
-  manifest ??= await (await get("models/manifest.json")).json();
+  manifest ??= await (await get("models/tray-1/manifest.json")).json();
   if (path === "model-info") {
     const info = (key: string) => ({
       available: !!manifest[key],

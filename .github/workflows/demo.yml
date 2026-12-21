@@ -38,6 +38,8 @@ jobs:
           npm install --prefix runtime --ignore-scripts onnxruntime-web@1.22.0
           cp runtime/node_modules/onnxruntime-web/dist/{ort.wasm.min.mjs,ort-wasm-simd-threaded.mjs,ort-wasm-simd-threaded.wasm} frontend/dist/
           cp -R samples models THIRD_PARTY_NOTICES.md frontend/dist/
+          cp models/tray-1/model.onnx frontend/dist/models/detection/model.onnx
+          cp models/tray-1/manifest.json frontend/dist/models/manifest.json
       - uses: actions/upload-pages-artifact@v3
         with:
           path: frontend/dist

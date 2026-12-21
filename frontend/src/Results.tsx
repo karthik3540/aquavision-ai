@@ -178,6 +178,14 @@ export function Results({
           </div>
           <div
             className="viewport"
+            style={
+              zoom === 1
+                ? {
+                    maxWidth: (64 * r.width) / r.height + "vh",
+                    marginInline: "auto",
+                  }
+                : undefined
+            }
             onPointerDown={(e) => {
               if (
                 e.pointerType !== "mouse" ||
